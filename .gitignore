@@ -1,0 +1,5 @@
+**/.terraform/
+**/terraform.tfstate*
+**/.terraform.lock.hcl
+services/write/bootstrap
+services/write/bootstrap.zip
